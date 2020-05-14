@@ -62,6 +62,33 @@ Actividades a realizar:
 
 * Integración y puesta a punto del EGSE en coordinación con el equipo de SW.
 
+***
+
+* Perfil requirido: 
+- Ingeniero electrónico, telecomunicaciones, industrial etc.
+
+- Conocimientos de dispositivos/protocolos HW: SpaceWire, SPI, UART (requerido)
+
+- Conocimiento de programación en VHDL (requerido)
+
+- Conocimiento de ISE WebPACK - Xilinx (requerido)
+
+- Conocimientos de Windows (requerido)
+
+- Conocimientos de Linux (requerido)
+
+- Conocimiento de programación en C (deseable)
+
+- Conocimiento de programación en C# (deseable)
+
+- Conocimiento de programación en Phyton (deseable)
+
+- Conocimiento de Visual Studio (deseable)
+
+- Nociones básicas de electrónica analógica y digital (requerido)
+
+- Nivel alto de inglés hablado y escrito (requerido)
+
 
 Fuentes: 
 
@@ -72,3 +99,7 @@ Curso práctico para iniciarse en C#.
 * https://www.udemy.com/course/practical-approach-to-beginner-c-language-by-professional/
 
 * https://www.udemy.com/course/csharp-tutorial-for-beginners/
+
+Descripción del perfil: 
+
+* https://www.linkedin.com/jobs/view/ingenieros-de-sw-y-egses-at-tti-594789284/?originalSubdomain=es
