@@ -7,7 +7,31 @@ Uno de los lenguajes a aprender sería C#. Los lenguajes usados serían C/C++/Py
 
 Entrando más en detalle sobre Visual Studio. Es un entorno de desarrollo integrado (IDE) para windows, linux. Es compatible con C/C++, Python, PHP, C#. 
 
-El puesto de trabajo está orientado a entregables. El horario es flexible, desde 10h o 11h. Hay 22 días de vacaciones + 10 días que cierra la empresa. 
+El puesto de trabajo está orientado a entregables. El horario es flexible, desde 10h o 11h. Hay 22 días de vacaciones + 10 
+días que cierra la empresa. 
+
+El grupo de trabajo está formado por 6 personas. Dos personas en Alto nivel, dos en middleware, y dos en bajo nivel. La idea es trabaja a corto plazo en alto nivel y comunicarse con un compañero. 
+
+Se habló del término EGSES. Totalmente interesante. Profundizando en la actividades que realiza este perfil, se forman los siguientes bloques: 
+
+***
+
+* Ingeniero de SW: 
+
+Actividades a realizar: 
+
+* Diseño, codificación e integración de pruebas de sistemas. 
+
+* Diseño, codificación e integración de SW embebido para pruebas de equipos. 
+
+* Elaboración de documentación asociada al diseño SW y campañas de pruebas. 
+
+* Asistencia de los hitos y revisiones del proyecto. 
+
+***
+
+Ingeniero SW EGSE: 
+
 Fuentes: 
 
 * https://pchart.soft112.com/
