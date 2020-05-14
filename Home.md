@@ -30,7 +30,38 @@ Actividades a realizar:
 
 ***
 
-Ingeniero SW EGSE: 
+* Ingeniero SW EGSE: 
+
+Actividades a realizar: 
+
+Diseño y desarrollo de firmware VHDL para pruebas eléctricas a nivel de tarjeta. 
+
+Desarrollo de librería y drivers para integración de IP cores desarrollados. 
+
+Soporte a los proyectos de integración. 
+
+Coordinación con el equipo de SW y proyectos. 
+
+***
+
+* Seguimiento EGSE: 
+
+Actividades a realizar: 
+
+* Seguimiento de las actividades técnicas y desarrolladas por subcontratistas. 
+
+* Elaboración de arquitectura del sistema. 
+
+* Diseño y puesta a punto de tarjetas electrónicas. 
+
+* Realización de planos de harness y planos mecánicos. 
+
+* Seguimiento del montaje del EGSE. 
+
+* Definición de interface HW/SW. 
+
+* Integración y puesta a punto del EGSE en coordinación con el equipo de SW.
+
 
 Fuentes: 
 
